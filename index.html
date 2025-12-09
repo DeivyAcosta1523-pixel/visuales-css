@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicios de colores y fondos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Sección con imagen de fondo -->
+  <div class="seccion">
+    Texto sobre la imagen
+  </div>
+
+  <!-- Ejemplo de transparencia con RGBA -->
+  <div class="contenedor">
+    <div class="caja caja-1">Alfa = 1</div>
+    <div class="caja caja-2">Alfa = 0.7</div>
+    <div class="caja caja-3">Alfa = 0.4</div>
+    <div class="caja caja-4">Alfa = 0.1</div>
+  </div>
+
+  <!-- Ejemplo de colores distintos -->
+  <div class="contenedor">
+    <div class="caja caja-nombre">Nombre</div>
+    <div class="caja caja-hex">Hex</div>
+    <div class="caja caja-rgb">RGB</div>
+    <div class="caja caja-rgba">RGBA</div>
+  </div>
+
+  <!-- Ejemplo de conversión Hex a RGB -->
+  <div class="contenedor">
+    <div class="caja caja-hex">Hex: #FF5733</div>
+    <div class="caja caja-rgb">RGB: (255, 87, 51)</div>
+  </div>
+
+  <!-- Header con imagen de fondo -->
+  <header class="hero">
+    <div class="contenido">
+      <h1>Laboratorio de color y fondos en CSS</h1>
+      <p>Ejercicios de apropiación: paletas, imágenes adaptativas, gradientes y banner promocional.</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <!-- EJERCICIO 1: Paleta de colores personalizada -->
+    <section>
+      <div class="seccion-titulo">Ejercicio 1: Paleta de colores personalizada</div>
+      <p class="subtexto">Cinco cajas con diferentes formas de color: hexadecimal, nombre, rgb(), rgba() y rgb con
+        porcentajes.</p>
+      <div class="grid grid-5 paleta">
+        <div class="caja hex">Hex: #E74C3C</div>
+        <div class="caja nombre">Nombre: royalblue</div>
+        <div class="caja rgb">RGB: rgb(46, 204, 113)</div>
+        <div class="caja rgba">RGBA: rgba(155, 89, 182, 0.8)</div>
+        <div class="caja rgb-porc">RGB %: rgb(100%, 50%, 0%)</div>
+      </div>
+    </section>
+
+    <!-- EJERCICIO 2: Fondo con imagen y diseño adaptativo -->
+    <section>
+      <div class="seccion-titulo">Ejercicio 2: Fondo con imagen y diseño adaptativo</div>
+      <p class="subtexto">Header con imagen responsiva, cover, centered, no-repeat y capa semitransparente en rgba().
+      </p>
+      <div class="caja" style="background:#fff; color:#333; min-height: 80px;">
+        El encabezado superior implementa: background-size: cover; background-position: center; background-repeat:
+        no-repeat; y overlay rgba().
+      </div>
+    </section>
+
+    <!-- EJERCICIO 3: Creación de gradientes temáticos -->
+    <section>
+      <div class="seccion-titulo">Ejercicio 3: Creación de gradientes temáticos</div>
+      <p class="subtexto">Tres cajas: lineal horizontal, lineal en ángulo y radial, con comentarios de efecto visual.
+      </p>
+      <div class="grid grid-3 gradientes">
+        <div class="caja lineal-horizontal">
+          Lineal horizontal<br />
+          linear-gradient(to right, #ff7f50, #1e90ff)
+        </div>
+        <div class="caja lineal-angulo">
+</body>

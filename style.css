@@ -1,0 +1,153 @@
+/* Reset y configuración base */
+:root {
+  --fuente: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --gris-fondo: #4869aa;
+  --texto-oscuro: #1f2328;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--fuente);
+  color: var(--texto-oscuro);
+  background: var(--gris-fondo);
+  line-height: 1.4;
+  min-height: 100vh;
+}
+
+/* Contenedor general */
+.contenedor {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+}
+
+/* Cajas generales */
+.caja {
+  width: 150px;
+  height: 100px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-weight: 600;
+  color: rgb(154, 48, 48);
+}
+
+/* Ejercicio 1: Paleta de colores */
+.paleta .hex { background-color: #E74C3C; }
+.paleta .nombre { background-color: royalblue; }
+.paleta .rgb { background-color: rgb(46, 204, 113); }
+.paleta .rgba { background-color: rgba(155, 89, 182, 0.8); }
+.paleta .rgb-porc { background-color: rgb(100%, 50%, 0%); }
+
+/* Ejercicio 2: Header con imagen */
+header.hero {
+  position: relative;
+  min-height: 42vh;
+  display: grid;
+  place-items: center;
+  color: #67ee6e;
+  text-align: center;
+  padding: 24px;
+  background-image: url("img/piz-bird-9762255_640.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+header.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(59, 28, 28, 0.35);
+}
+header.hero .contenido {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+header.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 4vw, 40px);
+}
+header.hero p {
+  margin: 0;
+  font-size: clamp(16px, 2.2vw, 20px);
+  opacity: 0.95;
+}
+
+/* Ejercicio 3: Gradientes */
+.gradientes .caja {
+  min-height: 140px;
+  padding: 12px;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+.gradientes .lineal-horizontal {
+  background: linear-gradient(to right, #ff7f50, #1e90ff);
+}
+.gradientes .lineal-angulo {
+  background: linear-gradient(45deg, #8e44ad, #f1c40f);
+  color: #222;
+}
+.gradientes .radial {
+  background: radial-gradient(circle at center, #00b894 0%, #0984e3 70%);
+}
+
+/* Ejercicio 4: Banner promocional */
+.banner {
+  display: grid;
+  place-items: center;
+  margin-top: 20px;
+}
+.banner .contenido {
+  width: min(680px, 92vw);
+  height: 140px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  color: #5bf508;
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+.banner .texto {
+  position: absolute;
+  inset: 16px auto auto 16px;
+  max-width: 60%;
+  text-shadow: 0 2px 6px rgba(229, 40, 175, 0.35);
+}
+.banner h3 {
+  margin: 0 0 6px;
+  font-size: clamp(18px, 2.6vw, 24px);
+}
+.banner p {
+  margin: 0;
+  font-size: clamp(13px, 2vw, 16px);
+  opacity: 0.95;
+}
+.banner .decoracion {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 110px;
+  height: 110px;
+  background-image: url("img/piz-bird-9762255_640.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  outline: 2px solid rgba(255,255,255,0.5);
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+  .grid-5 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: 1fr; }
+  .paleta .caja { min-height: 80px; }
+  .gradientes .caja { min-height: 120px; }
+  .banner .texto { max-width: 66%; }
+}
